@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Segment A11y Issue</string>
+    <string name="title_activity_main">Segment A11y Issue</string>
+    <string name="package_name">io.ionic.issue.a11y.announce.segment</string>
+    <string name="custom_url_scheme">io.ionic.issue.a11y.announce.segment</string>
+</resources>
