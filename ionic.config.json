@@ -1,0 +1,7 @@
+{
+  "name": "Segment A11y Issue",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
